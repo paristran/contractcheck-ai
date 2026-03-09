@@ -1,0 +1,317 @@
+# ==========================================
+# OS FILES
+# ==========================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# ==========================================
+# ENVIRONMENT VARIABLES
+# ==========================================
+.env
+.env.local
+.env.*.local
+.env.production
+.env.staging
+*.env
+
+# ==========================================
+# NODE.JS / FRONTEND
+# ==========================================
+
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build outputs
+.next/
+out/
+build/
+dist/
+.next-cache/
+
+# Testing
+coverage/
+.nyc_output/
+*.lcov
+
+# Misc
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Vercel
+.vercel
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# ==========================================
+# PYTHON / BACKEND
+# ==========================================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+pytest_cache/
+
+# Translations
+*.mo
+*.pot
+
+# Environments
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.spyderproject
+.spyproject
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# ==========================================
+# DATABASE
+# ==========================================
+*.db
+*.sqlite
+*.sqlite3
+*.sql.gz
+
+# ==========================================
+# UPLOADS / FILES
+# ==========================================
+uploads/
+temp/
+tmp/
+*.pdf
+*.docx
+*.doc
+
+# ==========================================
+# DOCKER
+# ==========================================
+.docker/
+docker-compose.override.yml
+
+# ==========================================
+# AWS / CLOUD
+# ==========================================
+.aws/
+credentials
+config
+
+# ==========================================
+# LOGS
+# ==========================================
+logs/
+*.log
+
+# ==========================================
+# MONITORING
+# ==========================================
+.sentry/
+
+# ==========================================
+# EDITORS / IDES
+# ==========================================
+# VSCode
+.vscode/
+*.code-workspace
+
+# JetBrains IDEs
+.idea/
+*.iml
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# ==========================================
+# TESTING
+# ==========================================
+test-results/
+playwright-report/
+test-report/
+junit.xml
+
+# ==========================================
+# MISC
+# ==========================================
+.secrets/
+secrets/
+credentials.json
+service-account.json
+*.pem
+*.key
+*.crt
+
+# ==========================================
+# OS GENERATED
+# ==========================================
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Desktop.ini
+
+# ==========================================
+# ARCHIVES
+# ==========================================
+*.zip
+*.tar.gz
+*.tar
+*.gz
+*.rar
+*.7z
+
+# ==========================================
+# DEPENDENCY DIRECTORIES
+# ==========================================
+jspm_packages/
+
+# ==========================================
+# SERVERLESS
+# ==========================================
+.serverless/
+
+# ==========================================
+# BACKUP FILES
+# ==========================================
+*~
+*.bak
+*.backup
+
+# ==========================================
+# PWA
+# ==========================================
+sw.js
+workbox-*.js
+
+# ==========================================
+# STORYBOOK
+# ==========================================
+.storybook-out
+
+# ==========================================
+# COMPILATION
+# ==========================================
+*.com
+*.class
+*.dll
+*.exe
+*.o
+*.so
+
+# ==========================================
+# PACKAGE FILES
+# ==========================================
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
+
+# ==========================================
+# PROJECT SPECIFIC
+# ==========================================
+contractcheck-ai-backup/
+*.bak
+local_data/
